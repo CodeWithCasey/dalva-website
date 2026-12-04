@@ -1,0 +1,13 @@
+{
+  "folders": [
+	{
+		"path": "."
+	},
+	{
+		"path": "../../FES-projects/treact-final-project/assets"
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "Dalvas-website"
+  }
+}
